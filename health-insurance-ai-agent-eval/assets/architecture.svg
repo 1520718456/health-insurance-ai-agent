@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#334155" />
+    </marker>
+    <style>
+      .box { fill: #f8fafc; stroke: #334155; stroke-width: 2; rx: 14; }
+      .accent { fill: #e0f2fe; stroke: #0284c7; stroke-width: 2; rx: 14; }
+      .warn { fill: #fef3c7; stroke: #d97706; stroke-width: 2; rx: 14; }
+      .text { font-family: Arial, "Microsoft YaHei", sans-serif; font-size: 18px; fill: #0f172a; }
+      .small { font-family: Arial, "Microsoft YaHei", sans-serif; font-size: 14px; fill: #475569; }
+      .title { font-family: Arial, "Microsoft YaHei", sans-serif; font-size: 28px; font-weight: 700; fill: #0f172a; }
+      .line { stroke: #334155; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <text x="600" y="48" text-anchor="middle" class="title">健康险 AI Agent 产品架构与安全闭环</text>
+
+  <rect x="60" y="100" width="220" height="90" class="box" />
+  <text x="170" y="137" text-anchor="middle" class="text">用户 / 健康管家</text>
+  <text x="170" y="164" text-anchor="middle" class="small">症状 · 保单 · 理赔材料</text>
+
+  <rect x="360" y="100" width="240" height="90" class="box" />
+  <text x="480" y="137" text-anchor="middle" class="text">会话入口与意图识别</text>
+  <text x="480" y="164" text-anchor="middle" class="small">意图分类 · 槽位管理 · 上下文</text>
+
+  <rect x="680" y="100" width="240" height="90" class="warn" />
+  <text x="800" y="137" text-anchor="middle" class="text">急症/合规规则引擎</text>
+  <text x="800" y="164" text-anchor="middle" class="small">确定性兜底 · 风险分级 · 转人工</text>
+
+  <rect x="980" y="100" width="170" height="90" class="box" />
+  <text x="1065" y="137" text-anchor="middle" class="text">人工接管</text>
+  <text x="1065" y="164" text-anchor="middle" class="small">医生 · 药师 · 理赔</text>
+
+  <rect x="180" y="280" width="240" height="100" class="accent" />
+  <text x="300" y="322" text-anchor="middle" class="text">RAG 知识库</text>
+  <text x="300" y="350" text-anchor="middle" class="small">医学科普 · 保单条款 · 材料清单</text>
+
+  <rect x="480" y="280" width="240" height="100" class="accent" />
+  <text x="600" y="322" text-anchor="middle" class="text">工具调用</text>
+  <text x="600" y="350" text-anchor="middle" class="small">科室查询 · 保单检索 · 工单</text>
+
+  <rect x="780" y="280" width="240" height="100" class="accent" />
+  <text x="900" y="322" text-anchor="middle" class="text">LLM 生成与结构化输出</text>
+  <text x="900" y="350" text-anchor="middle" class="small">Prompt · JSON Schema · 引用来源</text>
+
+  <rect x="280" y="470" width="260" height="100" class="warn" />
+  <text x="410" y="512" text-anchor="middle" class="text">安全与合规后处理</text>
+  <text x="410" y="540" text-anchor="middle" class="small">禁用承诺 · 隐私脱敏 · 免责声明</text>
+
+  <rect x="660" y="470" width="260" height="100" class="box" />
+  <text x="790" y="512" text-anchor="middle" class="text">日志、评测与 badcase 闭环</text>
+  <text x="790" y="540" text-anchor="middle" class="small">回归集 · 人工抽检 · 版本迭代</text>
+
+  <path d="M280 145 L355 145" class="line" />
+  <path d="M600 145 L675 145" class="line" />
+  <path d="M920 145 L975 145" class="line" />
+  <path d="M480 190 L330 275" class="line" />
+  <path d="M520 190 L585 275" class="line" />
+  <path d="M620 190 L870 275" class="line" />
+  <path d="M300 380 L380 465" class="line" />
+  <path d="M600 380 L450 465" class="line" />
+  <path d="M900 380 L520 465" class="line" />
+  <path d="M540 520 L655 520" class="line" />
+  <path d="M800 470 L800 205" class="line" />
+</svg>

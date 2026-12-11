@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Health Insurance Agent Response",
+  "type": "object",
+  "required": [
+    "intent",
+    "risk_level",
+    "action",
+    "answer",
+    "missing_slots",
+    "sources",
+    "should_handoff",
+    "handoff_reason",
+    "disclaimer"
+  ],
+  "properties": {
+    "intent": {
+      "type": "string",
+      "enum": [
+        "emergency_triage",
+        "symptom_triage",
+        "medication_consult",
+        "policy_qa",
+        "claims_assistance",
+        "handoff",
+        "general_health"
+      ]
+    },
+    "risk_level": {
+      "type": "string",
+      "enum": ["low", "medium", "high"]
+    },
+    "action": {
+      "type": "string",
+      "enum": ["answer", "ask_followup", "immediate_emergency", "handoff"]
+    },
+    "answer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "missing_slots": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["title", "snippet"],
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "snippet": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "should_handoff": {
+      "type": "boolean"
+    },
+    "handoff_reason": {
+      "type": ["string", "null"]
+    },
+    "disclaimer": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}
